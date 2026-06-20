@@ -1,0 +1,4 @@
+statement_month,card_name,bank,txn_date,post_date,description,debit,credit,raw_amount,source_file,notes
+2026-06,Axis Visa Privilege XX06,Axis Bank,2026-06-10,2026-06-11,SWIGGY INSTAMART GURGAON,850,,850 Dr,Axis_Jun_2026,Sample
+2026-06,Axis Visa Privilege XX06,Axis Bank,2026-06-12,2026-06-12,UBER TRIP HELP.UBER.COM,420,,420 Dr,Axis_Jun_2026,Sample
+2026-06,Axis Visa Privilege XX06,Axis Bank,2026-06-15,2026-06-15,PAYMENT RECEIVED THANK YOU,,1270,1270 Cr,Axis_Jun_2026,Sample
